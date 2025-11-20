@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/x</title>
+    <link rel="shortcut icon" href="https://abs.twimg.com/favicons/twitter-pip.3.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body class=" bg-black text-white">
+    <div class="flex md:container mx-auto my-4">
+        <div class="first w-16 md:w-[71%]">
+
+            <div class="sidebar flex md:items-end flex-col sticky top-0">
+
+                <div class="logo invert my-4 self-start mx-2 md:mx-16">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true"
+                        class="w-8 m-auto r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk">
+                        <g>
+                            <path
+                                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                            </path>
+                        </g>
+                    </svg>
+                </div>
+
+                <ul class="flex flex-col text-2xl space-y-3 md:px-11 font-bold w-full">
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">home</span><span
+                            class="hidden md:block">Home</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">search</span><span
+                            class="hidden md:block">Explore</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">notifications</span><span
+                            class="hidden md:block">Notifications</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">mail</span><span
+                            class="hidden md:block">Messages</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">message</span><span
+                            class="hidden md:block">Grok</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl"> lists </span><span
+                            class="hidden md:block">List</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">bookmarks </span><span
+                            class="hidden md:block">Bookmarks</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl"> Group</span><span
+                            class="hidden md:block">Communities</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">box </span><span
+                            class="hidden md:block">Premium</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">person </span><span
+                            class="hidden md:block">Profile</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center px-4 justify-center mr-4 md:w-fit gap-3 hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover: rounded-full">
+                        <span class="material-symbols-outlined text-3xl">pending</span><span
+                            class="hidden md:block">More</span>
+                    </li>
+                    <li>
+                        <div class="button w-full text-center my-4">
+                            <button
+                                class="hidden md:block bg-[#eff3f4] px-20 text-xl rounded-full py-3 text-black">Post</button>
+                            <button
+                                class="block md:hidden bg-[#eff3f4] px-2 md:px-4 text-xl rounded-full py-1 md:py-3 text-black">
+                                <span class="material-symbols-outlined">
+                                    edit
+                                </span>
+                            </button>
+                        </div>
+                    </li>
+                </ul>
+                <div class="userprofile w-full mt-10  justify-end mx-10 hidden md:flex">
+                    <div
+                        class="item p-3 items-center gap-5 justify-end mx-5 flex   hover:bg-gray-800 cursor-pointer rounded-full w-fit">
+
+                        <div class="p1"><img class="w-12 h-12"
+                                src="https://images.unsplash.com/photo-1519575706483-221027bfbb31?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGFja2VyfGVufDB8fDB8fHww"
+                                alt="vercel"></div>
+                        <div class="p2 ">
+                            <div>Alpha Hacker</div>
+                            <div class="text-gray-500">@alphahacker</div>
+                        </div>
+
+                        <div class="p3 text-2xl">
+                            ...
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="secod w-full border-[1px] border-x-gray-600 border-y-black ">
+            <div class="top flex p-3 sticky top-0 bg-black backdrop-blur-lg opacity-80">
+                <div class="absolute w-16 rounded-full h-1 bg-blue-500 bottom-0 left-[19%] z-10"></div>
+                <div class="left w-1/2 flex justify-center font-bold text-lg">For You</div>
+                <div class="right  w-1/2 flex justify-center font-bold text-xlg">Following</div>
+                <div class="settings mx-2"><span class="material-symbols-outlined">
+                        settings
+                    </span></div>
+            </div>
+            <div class="h-[1px] w-full bg-gray-700"></div>
+
+            <div class="whatishapp flex gap-4 my-3">
+                <div class="img m-2 w-16">
+                    <img src="https://pbs.twimg.com/profile_images/1983941000927272960/72y26LAT_400x400.jpg" alt=""
+                        class="rounded-full">
+                </div>
+                <div class="w-full">
+                    <input class="w-full h-7 my-2 bg-black text-white outline-none text-xl" type="text"
+                        placeholder="What is happening?!">
+                    <div class="text-blue-600 flex items-center gap-3 w-full my-4">
+                        <span class="material-symbols-outlined">
+                            globe_asia
+                        </span>
+                        <span class="font-bold">Everyone can reply</span>
+                    </div>
+                    <div class="w-[90%] h-[0.2px] bg-gray-400 my-3"></div>
+                    <div class="flex justify-between">
+
+                        <div class="blueicons flex gap-2 text-blue-400 items-center">
+                            <span class="material-symbols-outlined cursor-pointer">
+                                image
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                gif
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                ballot
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                sentiment_satisfied
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                calendar_clock
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                location_on
+                            </span>
+                        </div>
+                        <div class="postbtn">
+                            <button
+                                class="bg-[#eff3f4] px-6 mx-5 text-sm rounded-full py-2 text-black font-bold">Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ⬇ posts -->
+
+            <div class="posts">
+                <div class="post  border-[1px] border-y-gray-600 border-x-0">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img class="w-16 rounded-full"
+                                src="https://img.freepik.com/free-vector/cute-astronaut-samurai-with-kitsune-mask-katana-sword-cartoon-vector-icon-illustration-science_138676-9360.jpg?t=st=1763621490~exp=1763625090~hmac=1fd3e1c70a7d9f6b2ffd331f04a9db4f7c787ea3941a3a814166d454e441e2f3&w=1060"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold hover:underline cursor-pointer text-white">ira</span> <span
+                                class="text-gray-500"> @iraseorita . Nov 18</span>
+                            <div>not stingy with jam</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/G6KSGn3XUAEPFJ4?format=jpg&name=small" alt="">
+                            </div>
+                            <div class="icons flex w-[70%] justify-between mx-3 text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span>1K
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img class="w-16 rounded-full"
+                                src="https://img.freepik.com/free-vector/hand-drawn-anime-kawaii-illustration_52683-126840.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold hover:underline cursor-pointer text-white">ELON CLIPS</span>
+                            <span class="text-gray-500"> 9:11 AM · Nov 19, 2025 194.5K Views</span>
+                            <div>Elon Musk and Jensen Huang were interviewed</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/G6JQN1qacAIXk1X?format=jpg&name=small" alt="">
+                            </div>
+                            <div class="icons flex w-[70%] justify-between mx-3 text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span>1K
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img class="w-16 rounded-full"
+                                src="https://img.freepik.com/free-photo/anime-style-character-space_23-2151134260.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold hover:underline cursor-pointer text-white">ira</span> <span
+                                class="text-gray-500"> @iraseorita . Nov 18</span>
+                            <div>not stingy with jam</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/G6HzPa6XkAACeg1?format=png&name=small" alt="">
+                            </div>
+                            <div class="icons flex w-[70%] justify-between mx-3 text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span>1K
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img class="w-16 rounded-full"
+                                src="https://img.freepik.com/free-photo/anime-character-with-dragon-illustration_23-2151117641.jpg?t=st=1763632901~exp=1763636501~hmac=b3f267910f9e835041c98c9475fb72a18d78f07974c2ec7c41c1ef52d8cfd871&w=1060"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold hover:underline cursor-pointer text-white">ira</span> <span
+                                class="text-gray-500"> @iraseorita . Nov 18</span>
+                            <div>not stingy with jam</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://pbs.twimg.com/media/G6LArF4XwAAAkrF?format=jpg&name=360x360" alt="">
+                            </div>
+                            <div class="icons flex w-[70%] justify-between mx-3 text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span>1K
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 cursor-pointer hover:rounded-full p-1">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span>1K
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ⬆ Posts -->
+
+            </div>
+        </div>
+        <div class="third w-full bg-red-500000 hidden md:block">
+
+            <div class="search m-3">
+                <input type="text" class="w-1/2 rounded-full bg-[#101218] text-white px-2 py-2" placeholder="Search">
+            </div>
+
+            <div class="whats sticky top-0 m-3 bg-[#101218] w-1/2 py-5 rounded-xl space-y-3">
+                <h1 class="text-xl font-bold px-2">What Happening</h1>
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mx-3">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">#Orry</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mx-3">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">#Alpha</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mx-3">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">#Hacker</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mx-3">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">#Master of Hacking</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+
+            </div>
+            <div class="who sticky top-[50vh] m-3 bg-[#16181c] w-1/2 py-5 rounded-xl px-3 space-y-1">
+                <h1 class="text-xl font-bold px-3">Who To Follow</h1>
+
+
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+
+                        <div class="p1"><img class="w-12 h-12"
+                                src="https://pbs.twimg.com/profile_images/1652878800311427073/j0-3owJd_bigger.jpg"
+                                alt="vercel"></div>
+                        <div class="p2 ">
+                            <div>Vercel</div>
+                            <div class="text-gray-500">@vercel</div>
+                        </div>
+                    </div>
+
+                    <div class="p3">
+                        <button class="bg-white text-black px-5 py-2 rounded-full font-bold">Follow</button>
+                    </div>
+
+                </div>
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+
+                        <div class="p1"><img class="w-12 h-12"
+                                src="https://pbs.twimg.com/profile_images/446356636710363136/OYIaJ1KK_bigger.png"
+                                alt="vercel"></div>
+                        <div class="p2 ">
+                            <div>React</div>
+                            <div class="text-gray-500">@react</div>
+                        </div>
+                    </div>
+
+                    <div class="p3">
+                        <button class="bg-white text-black px-5 py-2 rounded-full font-bold">Follow</button>
+                    </div>
+
+                </div>
+                <div class="item p-3 items-center gap-2 flex justify-between hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+
+                        <div class="p1"><img class="w-12 h-12"
+                                src="https://pbs.twimg.com/profile_images/989513875124117504/UNMIb20k_bigger.jpg"
+                                alt="vercel"></div>
+                        <div class="p2 ">
+                            <div>Shad.js</div>
+                            <div class="text-gray-500">@shad</div>
+                        </div>
+                    </div>
+
+                    <div class="p3">
+                        <button class="bg-white text-black px-5 py-2 rounded-full font-bold">Follow</button>
+                    </div>
+
+                </div>
+                <div class="text-blue-600 px-3 cursor-pointer hover:underline my-5">Show More</div>
+            </div>
+            <div class="terms sticky top-[84vh] m-3 text-xs text-gray-500 px-3  w-1/2 py-5   space-y-1">
+                <span class="hover:underline cursor-pointer mr-2">Terms of Service</span>
+                <span class="hover:underline cursor-pointer mr-2">Privacy Policy</span>
+                <span class="hover:underline cursor-pointer mr-2">Cookie Policy</span>
+                <span class="hover:underline cursor-pointer mr-2">Accessibility</span>
+                <span class="hover:underline cursor-pointer mr-2">Ads info</span>
+                <span class="hover:underline cursor-pointer mr-2">More</span>
+                <span class="hover:underline cursor-pointer mr-2">© 2024 X Corp.</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
